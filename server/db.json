@@ -2,19 +2,19 @@
   "usuarios": [
     {
       "id": "1",
-      "nome": "Gregory",
-      "email": "gregory@gmail.com",
+      "nome": "Stan",
+      "email": "stan@gmail.com",
       "senha": "5",
       "tipo": "Sim",
-      "imagemUrl": "https://i.pinimg.com/236x/ba/d3/84/bad3847f224bb1bd021bd34898771b01.jpg"
+      "imagemUrl": "https://images.paramount.tech/uri/mgid:arc:imageassetref:shared.southpark.br.en-us:3fa2eed6-7160-4201-9b28-f26944cd84cc?quality=0.7&gen=ntrn"
     },
     {
       "id": "2",
-      "nome": "Cristiano",
-      "email": "cristiano@gmail.com",
+      "nome": "Kiko",
+      "email": "kiko@gmail.com",
       "senha": "7",
       "tipo": "Sim",
-      "imagemUrl": "https://i.pinimg.com/736x/a0/5a/1d/a05a1d8ce76262357f6ea2a9db72a371.jpg"
+      "imagemUrl": "https://yt3.googleusercontent.com/Z39sQOL56dN3kwfvZ4tkgBsPcBC5EVLa8Gs4AL_emyf9Xq5maaetGDIygtwT3gvHo_Q2Sn8E=s900-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "4",
@@ -200,6 +200,21 @@
       "precoCusto": "70",
       "precoVenda": "76.5",
       "imagemUrl": "https://uploads.metroimg.com/wp-content/uploads/2023/01/03150942/WhatsApp-Image-2023-01-03-at-15.09.13.jpeg"
+    },
+    {
+      "id": "c0aa",
+      "sku": "0123456789",
+      "nome": "aa",
+      "descricao": "aa",
+      "categoria": "Moda e Vestuário",
+      "marca": "aa",
+      "fornecedor": "aa",
+      "quantidade": "4",
+      "tamanho": "222",
+      "medida": "mL",
+      "precoCusto": "3",
+      "precoVenda": "3",
+      "imagemUrl": "https://super.abril.com.br/wp-content/uploads/2018/07/kenny_site.jpg?crop=1&resize=1212,909"
     }
   ],
   "categorias": [
